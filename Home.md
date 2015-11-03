@@ -102,4 +102,6 @@ An example of viewing a fusion candidate with recovered read evidence using IGV 
 
 <img src="https://raw.githubusercontent.com/wiki/FusionInspector/FusionInspector/images/IGV_FusionInspector_view.png" />
 
+## User support
 
+Contact us on our google group <https://groups.google.com/forum/#!forum/trinity_ctat_users>
