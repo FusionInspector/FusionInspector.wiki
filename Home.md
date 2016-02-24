@@ -25,8 +25,13 @@ FusionInspector requires the following companion software tools to be installed:
 * [bgzip from the htslib package] (https://github.com/samtools/htslib/releases/tag/1.3) 
 
 * And the following non-standard Perl modules:
-    ** URI::Escape
-    ** Set::IntervalTree
+
+   * URI::Escape
+
+   * Set::IntervalTree
+
+   * DB_File
+
 >The [cpanm](http://www.cpan.org/modules/INSTALL.html) tool is useful for local installations of these.
 
 **Be sure STAR, samtools, and bgzip are available via your PATH env var setting, and create env var TRINITY_HOME set to the Trinity installation directory.**
