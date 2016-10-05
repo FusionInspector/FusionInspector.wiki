@@ -112,9 +112,19 @@ When the '--prep\_for_IGV' parameter is specified, a number of files as shown be
     finspector.junction_reads.bam : alignments of the breakpoint-junction supporting reads.
     finspector.spanning_reads.bam : alignments of the breakpoint-spanning paired-end reads.
 
-An example of viewing a fusion candidate with recovered read evidence using IGV is shown below.
+An example of viewing a fusion candidate with recovered read evidence using IGV is shown below. 
+
+You can load the 'finspector.fa' as a 'new genome' and then load up the various gtf and bam files for viewing, or simply run a command like so (assuming you have IGV installed and the 'igv.sh' script in your PATH setting):
+
+    %  igv.sh -g `pwd`/finspector.fa \
+    `pwd`/finspector.gtf,`pwd`/finspector.spanning_reads.bam,`pwd`/finspector.junction_reads.bam
+
+and the view would look similar to this:
 
 <img src="https://raw.githubusercontent.com/wiki/FusionInspector/FusionInspector/images/IGV_FusionInspector_view.png" />
+
+
+where you can readily examine the paired-end and split-read evidence for any of the supported fusions. 
 
 
 ## Example data and execution
