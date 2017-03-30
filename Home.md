@@ -22,7 +22,7 @@ FusionInspector requires the following companion software tools to be installed:
 
 * [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki) (Even if you do not wish to de novo assemble fusion transcripts, components of the Trinity software are still required.)
 
-* [samtools v0.19 - an old but reliable version](https://sourceforge.net/projects/samtools/files/samtools/0.1.19/)
+* [samtools](https://sourceforge.net/projects/samtools/files/samtools/) (modern versions, 1.3+)
 
 * [bgzip from the htslib package] (https://github.com/samtools/htslib/releases/tag/1.3) 
 
