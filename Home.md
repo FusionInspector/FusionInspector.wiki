@@ -75,30 +75,13 @@ Given this list of fusions, we'll run FusionInspector like so:
 
 The final output of FusionInspector is a file called 'finspector.fusion_predictions.final', which you'll find in the --out_dir specified.  The format of this file is tab-delimited and contains the following fields and formatting:
 
-    0       #fusion_name
-    1       JunctionReads
-    2       SpanningFrags
-    3       Splice_type
-    4       LeftGene 
-    5       LeftBreakpoint
-    6       RightGene
-    7       RightBreakpoint
-    8       JunctionReads
-    9       SpanningFrags
-    10      Annotations
-
-
-    0       HS3ST3A1--C1QTNF2
-    1       106
-    2       1254
-    3       ONLY_REF_SPLICE
-    4       HS3ST3A1
-    5       chr17:13503848:-
-    6       C1QTNF2
-    7       chr5:159776788:-
-    8       fragBp1383/1,fragBp1365/1,... # the exact reads identified as breakpoint-junction reads
-    9       fragBp692,fragBp277,fragBp389,... # the names of the fragments containing breakpoint-spanning paired reads.
-    10      .
+```
+#FusionName            JunctionReadCount  SpanningFragCount  LeftGene                         LeftLocalBreakpoint  LeftBreakpoint     RightGene                        RightLocalBreakpoint  RightBreakpoint    SpliceType                    LargeAnchorSupport  NumCounterFusionLeft  NumCounterFusionRight  FAF_left  FAF_right  LeftBreakDinuc  LeftBreakEntropy  RightBreakDinuc  RightBreakEntropy  FFPM
+THRA--AC090627.1       88                 97                 THRA^ENSG00000126351.8           11793                chr17:38243106:+   AC090627.1^ENSG00000235300.3     21568                 chr17:46371709:+   ONLY_REF_SPLICE               YES                 24                    0                      0.89      1.00       GT              1.8892            AG               1.9656             8.6326
+ACACA--STAC2           62                 45                 ACACA^ENSG00000132142.15         66695                chr17:35479453:-   STAC2^ENSG00000141750.6          81161                 chr17:37374426:-   ONLY_REF_SPLICE               YES                 233                   1                      0.31      0.99       GT              1.9656            AG               1.9656             4.9929
+RPS6KB1--SNF8          37                 46                 RPS6KB1^ENSG00000108443.9        1240                 chr17:57970686:+   SNF8^ENSG00000159210.5           26089                 chr17:47021337:-   ONLY_REF_SPLICE               YES                 93                    486                    0.47      0.15       GT              1.3753            AG               1.8323             3.873
+TOB1--SYNRG            22                 35                 TOB1^ENSG00000141232.4           2782                 chr17:48943419:-   SYNRG^ENSG00000006114.11         37847                 chr17:35880751:-   ONLY_REF_SPLICE               YES                 104                   49                     0.35      0.54       GT              1.4566            AG               1.8892             2.6598
+```
 
 
 >The .final files can be large and difficult to navigate due to all the evidence reads being described.  Instead, try navigating the .final.abridged file, which contains all the above information, but excludes the names of the reads.
