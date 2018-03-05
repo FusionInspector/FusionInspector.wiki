@@ -73,7 +73,7 @@ Given this list of fusions, we'll run FusionInspector like so:
 
 ## Output of FusionInspector
 
-The final output of FusionInspector is a file called 'finspector.fusion_predictions.final', which you'll find in the --out_dir specified.  The format of this file is tab-delimited and contains the following fields and formatting:
+The final output of FusionInspector is a file called 'finspector.fusion_predictions.final.abridged.FFPM', which you'll find in the --out_dir specified.  The format of this file is tab-delimited and contains the following fields and formatting:
 
 ```
 #FusionName            JunctionReadCount  SpanningFragCount  LeftGene                         LeftLocalBreakpoint  LeftBreakpoint     RightGene                        RightLocalBreakpoint  RightBreakpoint    SpliceType                    LargeAnchorSupport  NumCounterFusionLeft  NumCounterFusionRight  FAF_left  FAF_right  LeftBreakDinuc  LeftBreakEntropy  RightBreakDinuc  RightBreakEntropy  FFPM
@@ -84,7 +84,7 @@ TOB1--SYNRG            22                 35                 TOB1^ENSG0000014123
 ```
 
 
->The .final files can be large and difficult to navigate due to all the evidence reads being described.  Instead, try navigating the .final.abridged file, which contains all the above information, but excludes the names of the reads.
+>There is also a .final file which contains most of the above fields along with the identity of the reads corresponding to fusion-supporting fragments. This file can be very large, and so the abridged version easier to navigate.
 
 ### Fusion Allelic Fraction
 
