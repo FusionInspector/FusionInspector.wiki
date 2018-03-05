@@ -103,6 +103,14 @@ The final output of FusionInspector is a file called 'finspector.fusion_predicti
 
 >The .final files can be large and difficult to navigate due to all the evidence reads being described.  Instead, try navigating the .final.abridged file, which contains all the above information, but excludes the names of the reads.
 
+### Fusion Allelic Fraction
+
+The fusion allelic fraction (FAF) is computed as a pragmatic way of estimating the relative expression of the fusion transcript as compared to the alternative non-fused allele of the gene.  The method underlying the calculation is illustrated below:
+
+<img src="images/FAF_computation.png" />
+
+
+## Visualizing the Fusion Evidence
 
 When the '--prep\_for_IGV' parameter is specified, a number of files as shown below are generated for viewing in the IGV (or other) genome browser:
 
