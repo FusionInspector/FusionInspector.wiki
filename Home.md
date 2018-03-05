@@ -75,6 +75,8 @@ Given this list of fusions, we'll run FusionInspector like so:
 
 The final output of FusionInspector is a file called 'finspector.fusion_predictions.final.abridged.FFPM', which you'll find in the --out_dir specified.  The format of this file is tab-delimited and contains the following fields and formatting:
 
+>scroll the window below to the right to see all the fields.
+
 ```
 #FusionName            JunctionReadCount  SpanningFragCount  LeftGene                         LeftLocalBreakpoint  LeftBreakpoint     RightGene                        RightLocalBreakpoint  RightBreakpoint    SpliceType                    LargeAnchorSupport  NumCounterFusionLeft  NumCounterFusionRight  FAF_left  FAF_right  LeftBreakDinuc  LeftBreakEntropy  RightBreakDinuc  RightBreakEntropy  FFPM
 THRA--AC090627.1       88                 97                 THRA^ENSG00000126351.8           11793                chr17:38243106:+   AC090627.1^ENSG00000235300.3     21568                 chr17:46371709:+   ONLY_REF_SPLICE               YES                 24                    0                      0.89      1.00       GT              1.8892            AG               1.9656             8.6326
