@@ -1,6 +1,6 @@
 # FusionInspector: In silico Validation of Fusion Transcript Predictions
 
-<img src="https://raw.githubusercontent.com/wiki/FusionInspector/FusionInspector/images/FusionInspectorsvg.png" />
+<img src="images/FusionInspectorsvg.png" width="200" />
 
 FusionInspector is a component of the [Trinity Cancer Transcriptome Analysis Toolkit (CTAT)](https://github.com/NCIP/Trinity_CTAT/wiki). FusionInspector assists in fusion transcript discovery by performing a supervised analysis of fusion predictions, attempting to recover and re-score evidence for such predictions.
 
@@ -117,7 +117,7 @@ You can load the 'finspector.fa' as a 'new genome' and then load up the various 
 
 and the view would look similar to this:
 
-<img src="https://raw.githubusercontent.com/wiki/FusionInspector/FusionInspector/images/IGV_FusionInspector_view.png" />
+<img src="https://raw.githubusercontent.com/wiki/FusionInspector/FusionInspector/images/finspector_bcr--abl.png" />
 
 
 where you can readily examine the paired-end and split-read evidence for any of the supported fusions. 
