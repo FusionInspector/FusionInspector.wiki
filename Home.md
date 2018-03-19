@@ -115,6 +115,21 @@ You can load the 'finspector.fa' as a 'new genome' and then load up the various 
     %  igv.sh -g `pwd`/finspector.fa \
     `pwd`/finspector.gtf,`pwd`/finspector.spanning_reads.bam,`pwd`/finspector.junction_reads.bam
 
+Or, if you want to load in via the graphical menu options, do the following:
+
+```
+Simply do Menu->Genomes->Create .genome File using IGV and use the following files which are in FusionInspector-inspect folder :
+
+finspector.fa
+finspector.fa.fai
+finspector.gtf
+cytoBand.txt
+After this, load the genome and File -> Add ...
+
+finspector.junction_reads.bam
+finspector.spanning_reads.bam
+```
+
 and the view would look similar to this:
 
 <img src="https://raw.githubusercontent.com/wiki/FusionInspector/FusionInspector/images/finspector_bcr--abl.png" />
