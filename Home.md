@@ -103,7 +103,7 @@ In the above image, there are 2 fusion-supporting fragments (green), there are 3
 When the '--prep\_for_IGV' parameter is specified, a number of files as shown below are generated for viewing in the IGV (or other) genome browser:
 
 
-    finspector.fa : the candidate fusion-gene contigs
+    finspector.fa : the candidate fusion-gene contigs (if you copy things elsewhere, make sure to als copy the index file finspector.fa.fai)
     finspector.bed : the reference gene structure annotations for fusion partners
     finspector.junction_reads.bam : alignments of the breakpoint-junction supporting reads.
     finspector.spanning_reads.bam : alignments of the breakpoint-spanning paired-end reads.
@@ -115,18 +115,19 @@ You can load the 'finspector.fa' as a 'new genome' and then load up the various 
     %  igv.sh -g `pwd`/finspector.fa \
     `pwd`/finspector.gtf,`pwd`/finspector.spanning_reads.bam,`pwd`/finspector.junction_reads.bam
 
-Or, if you want to load in via the graphical menu options, do the following:
+Or, if you want to load in via the graphical menu options, simply do the following:
 
 ```
-Simply do Menu->Genomes->Create .genome File using IGV and use the following files which are in FusionInspector-inspect folder :
+Menu->Genomes->Create .genome File using IGV and use the following files which are in FusionInspector-inspect folder :
 
-finspector.fa
-finspector.fa.fai
+finspector.fa # note: if you copy things: the index file finspector.fa.fai should be in the same folder
 finspector.gtf
 cytoBand.txt
+```
 After this, load the genome and File -> Add ...
 
-finspector.junction_reads.bam
+```
+finspector.junction_reads.bam  # if you copy things: the  *.bam.bai index files should be in the same folder
 finspector.spanning_reads.bam
 ```
 
