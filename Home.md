@@ -146,16 +146,16 @@ SpliceType: category of support at the fusion breakpoint: {
                 INCL_NON_REF_SPLICE: fusion breakpoint occurs at a breakpoint that does not involve all reference (known) exon junctions.
                 NO_JUNCTION_READS_IDENTIFIED: only spanning fragments support the fusion. (can only happen if --min_junction_reads is set to zero).
            }
-LargeAnchorSupport
-NumCounterFusionLeft
-NumCounterFusionRight
-FAR_left
-FAR_right
-LeftBreakDinuc
-LeftBreakEntropy
-RightBreakDinuc
-RightBreakEntropy
-FFPM
+LargeAnchorSupport:  YES|NO, indicates whether there are at least 25 aligned bases on each side of the fusion breakpoint.
+NumCounterFusionLeft:  Number of RNA-Seq fragments supporting the alternative non-fused allele at the left junction breakpoint. 
+NumCounterFusionRight:  Number of RNA-Seq fragments supporting the alternative non-fused allele at the right junction breakpoint.
+FAR_left:  Left fusion allelic ratio (see figure below)
+FAR_right:  Right fusion allelic ratio  (see figure below)
+LeftBreakDinuc: the genomic dinucleotides found at the left breakpoint (putative splice site if splicing is involved).
+LeftBreakEntropy: entropy calculation for the 15 bases immediately upstream from the fusion junction.
+RightBreakDinuc:  the genomic dinucleotides found at the right breakpoint (putative splice site if splicing is involved).
+RightBreakEntropy: entropy calculation for the 15 bases immediately downstream from the fusion junction.
+FFPM: normalized measure of the quantity of RNA-Seq fragments supporting the fusion event as:  fusion fragments per total million RNA-Seq fragments.
 ```
 
 ### Fusion Allelic Ratio
