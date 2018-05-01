@@ -78,7 +78,7 @@ The final output of FusionInspector is a file called 'finspector.fusion_predicti
 >Scroll the window below to the right to see all the fields.
 
 ```
-#FusionName            JunctionReadCount  SpanningFragCount  LeftGene                         LeftLocalBreakpoint  LeftBreakpoint     RightGene                        RightLocalBreakpoint  RightBreakpoint    SpliceType                    LargeAnchorSupport  NumCounterFusionLeft  NumCounterFusionRight  FAF_left  FAF_right  LeftBreakDinuc  LeftBreakEntropy  RightBreakDinuc  RightBreakEntropy  FFPM
+#FusionName            JunctionReadCount  SpanningFragCount  LeftGene                         LeftLocalBreakpoint  LeftBreakpoint     RightGene                        RightLocalBreakpoint  RightBreakpoint    SpliceType                    LargeAnchorSupport  NumCounterFusionLeft  NumCounterFusionRight  FAR_left  FAR_right  LeftBreakDinuc  LeftBreakEntropy  RightBreakDinuc  RightBreakEntropy  FFPM
 THRA--AC090627.1       88                 97                 THRA^ENSG00000126351.8           11793                chr17:38243106:+   AC090627.1^ENSG00000235300.3     21568                 chr17:46371709:+   ONLY_REF_SPLICE               YES                 24                    0                      0.89      1.00       GT              1.8892            AG               1.9656             8.6326
 ACACA--STAC2           62                 45                 ACACA^ENSG00000132142.15         66695                chr17:35479453:-   STAC2^ENSG00000141750.6          81161                 chr17:37374426:-   ONLY_REF_SPLICE               YES                 233                   1                      0.31      0.99       GT              1.9656            AG               1.9656             4.9929
 RPS6KB1--SNF8          37                 46                 RPS6KB1^ENSG00000108443.9        1240                 chr17:57970686:+   SNF8^ENSG00000159210.5           26089                 chr17:47021337:-   ONLY_REF_SPLICE               YES                 93                    486                    0.47      0.15       GT              1.3753            AG               1.8323             3.873
@@ -88,13 +88,13 @@ TOB1--SYNRG            22                 35                 TOB1^ENSG0000014123
 
 There is also a .final file which contains most of the above fields along with the identity of the reads corresponding to fusion-supporting fragments. This file can be very large, and so the abridged version easier to navigate.
 
-### Fusion Allelic Fraction
+### Fusion Allelic Ratio
 
-The fusion allelic fraction (FAF) is computed as a pragmatic way of estimating the relative expression of the fusion transcript as compared to the alternative non-fused allele of the gene.  The method underlying the calculation is illustrated below:
+The fusion allelic ratio (FAR) is computed as a pragmatic way of estimating the relative expression of the fusion transcript as compared to the alternative non-fused allele of the gene.  The method underlying the calculation is illustrated below:
 
-<img src="images/FAF_computation.png" />
+<img src="images/FAR_computation.png" />
 
-In the above image, there are 2 fusion-supporting fragments (green), there are 3 fragments (blue) that correspond to the non-fused geneA allele, and there is 1 fragment (purple) supporting the non-fused geneB allele.  The fusion allele fraction (FAF) is computed separately for each of the fused genes and reflects the proportion of evidence supporting the fused-allele as compared to the total number of reads at the breakpoint.  While this is not a highly accurate measurement of the ratio of fused vs. non-fused transcripts, it's a useful metric to serve as a proxy for this information.  Accurate measurements would require performing abundance estimation based on knowing the exact structures and lengths of the full-length fused and non-fused isoforms being expressed.  This additional functionality is still pending but will be addressed in a future software release.  
+In the above image, there are 2 fusion-supporting fragments (green), there are 3 fragments (blue) that correspond to the non-fused geneA allele, and there is 1 fragment (purple) supporting the non-fused geneB allele.  The fusion allele ratio (FAR) is computed separately for each of the fused genes and reflects the proportion of evidence supporting the fused-allele as compared to the number of reads supporting the non-fused allele and overlapping the fusion transcript breakpoint.  While this is not a highly accurate measurement of the ratio of fused vs. non-fused transcripts, it's a useful metric to serve as a proxy for this information.  Accurate measurements would require performing abundance estimation based on knowing the exact structures and lengths of the full-length fused and non-fused isoforms being expressed.  This additional functionality is still pending but will be addressed in a future software release.  
 
 >For now, we use FFPM as our proxy for fusion transcript expression, and FAF as a proxy for relative expression of the fusion transcript to non-fused alleles.
 
