@@ -38,6 +38,12 @@ FusionInspector requires the following companion software tools to be installed:
 
 **Be sure STAR, samtools, and bgzip are available via your PATH env var setting, and create env var TRINITY_HOME set to the Trinity installation directory.**
 
+## 3 ways to get started:
+1. git clone https://github.com/FusionInspector/FusionInspector.git
+2. [Conda installation](https://github.com/FusionInspector/FusionInspector/wiki/Conda-installation)
+3. [Galaxy toolshed installation of the tool](https://github.com/FusionInspector/FusionInspector/wiki/Galaxy-toolshed-installation-of-the-tool)
+4. Run this tool via our [Trinity CTAT Galaxy Portal](https://galaxy.ncgas-trinity.indiana.edu).
+
 ### Data requirements
 
 FusionInspector is a component of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki), and as with the other fusion-transcriptome components of CTAT, FusionInspector leverages the [FusionFilter](https://github.com/FusionFilter/FusionFilter/wiki) data resources.  Visit the [FusionFilter](https://github.com/FusionFilter/FusionFilter/wiki) website for links to existing data resources for human fusion transcript detection, or instructions on how to build your own data resources for use with CTAT.
