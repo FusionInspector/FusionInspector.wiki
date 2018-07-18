@@ -2,4 +2,4 @@ You can gain detailed insight into Bioconda packages [here](https://bioconda.git
 
 **Bioconda installation of ctat_fusion_inspector**
 
-conda install fusion_inspector
+conda install fusion-inspector
