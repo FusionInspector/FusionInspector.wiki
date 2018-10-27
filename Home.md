@@ -22,6 +22,8 @@ FusionInspector requires the following companion software tools to be installed:
 
 * [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki) (Even if you do not wish to de novo assemble fusion transcripts, components of the Trinity software are still required.)
 
+* [GMAP](http://research-pub.gene.com/gmap/) is required if you perform the Trinity de novo reconstruction and used to align the Trinity transcripts back to the fusion contigs.
+
 * [samtools](https://sourceforge.net/projects/samtools/files/samtools/) (modern versions, 1.3+)
 
 * [bgzip from the htslib package](https://github.com/samtools/htslib/releases/tag/1.3) 
