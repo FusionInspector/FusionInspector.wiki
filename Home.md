@@ -193,20 +193,22 @@ You can load the 'finspector.fa' as a 'new genome' and then load up the various 
     %  igv.sh -g `pwd`/finspector.fa \
     `pwd`/finspector.gtf,`pwd`/finspector.spanning_reads.bam,`pwd`/finspector.junction_reads.bam
 
-Or, if you want to load in via the graphical menu options, simply do the following:
+Alternatively, if you want to load the fusion evidence using the IGV's graphical menu options, do the following:
 
 ```
-Menu->Genomes->Create .genome File using IGV and use the following files which are in FusionInspector-inspect folder :
+Menu->Genomes->Create .genome File using IGV and use the following files which are in the FusionInspector-inspect folder :
 
-finspector.fa # note: if you copy things: the index file finspector.fa.fai should be in the same folder
-finspector.gtf
-cytoBand.txt
+finspector.fa # Make sure the index file finspector.fa.fai is in the same folder
+finspector.gtf # use this for 'Genes'
+cytoBand.txt  # use this for 'optional Cytoband'
 ```
-After this, load the genome and File -> Add ...
+
+After this, select the genome from the drop-down list and proceed to add add the bam files by 
+choosing `File -> Load from File ...`
 
 ```
-finspector.junction_reads.bam  # if you copy things: the  *.bam.bai index files should be in the same folder
-finspector.spanning_reads.bam
+finspector.junction_reads.bam  # make sure the corresponding *.bam.bai files ...
+finspector.spanning_reads.bam  # ... are in the same folder
 ```
 
 and the view would look similar to this:
