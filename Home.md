@@ -178,7 +178,7 @@ In the above image, there are 2 fusion-supporting fragments (green), there are 3
 
 ## Visualizing the Fusion Evidence
 
-When the '--prep\_for_IGV' parameter is specified, a number of files as shown below are generated for viewing in the IGV (or other) genome browser:
+When the `--prep\_for_IGV` parameter is specified, a number of files as shown below are generated for viewing in the IGV (or other) genome browser:
 
 
     finspector.fa : the candidate fusion-gene contigs (if you copy things elsewhere, make sure to als copy the index file finspector.fa.fai)
@@ -193,17 +193,17 @@ You can load the 'finspector.fa' as a 'new genome' and then load up the various 
     %  igv.sh -g `pwd`/finspector.fa \
     `pwd`/finspector.gtf,`pwd`/finspector.spanning_reads.bam,`pwd`/finspector.junction_reads.bam
 
-Alternatively, if you want to load the fusion evidence using the IGV's graphical menu options, do the following:
+Alternatively, if you want to load the fusion evidence using IGV's graphical menu options, do the following:
+
+Use `Menu->Genomes->Create .genome File`, then choose the name and description yourself, then add the following files which you can find in FusionInspector-inspect folder:
 
 ```
-Menu->Genomes->Create .genome File using IGV and use the following files which are in the FusionInspector-inspect folder :
-
 finspector.fa # Make sure the index file finspector.fa.fai is in the same folder
 finspector.gtf # use this for 'Genes'
 cytoBand.txt  # use this for 'optional Cytoband'
 ```
 
-After this, select the genome from the drop-down list and proceed to add add the bam files by 
+Your IGV 'minigenome' is now ready but has no reads loaded yet. To do that, select your freshly created minigenome from the drop-down list and proceed to add add the bam files by 
 choosing `File -> Load from File ...`
 
 ```
@@ -211,7 +211,7 @@ finspector.junction_reads.bam  # make sure the corresponding *.bam.bai files ...
 finspector.spanning_reads.bam  # ... are in the same folder
 ```
 
-and the view would look similar to this:
+The view (from invoking `igv.sh` or the manual steps) would look similar to this:
 
 <img src="https://raw.githubusercontent.com/wiki/FusionInspector/FusionInspector/images/finspector_bcr--abl.png" />
 
