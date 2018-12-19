@@ -178,7 +178,7 @@ In the above image, there are 2 fusion-supporting fragments (green), there are 3
 
 ## Visualizing the Fusion Evidence
 
-When the `--prep\_for_IGV` parameter is specified, a number of files as shown below are generated for viewing in the IGV (or other) genome browser:
+When the `--prep_for_IGV` parameter is specified, a number of files as shown below are generated for viewing in the IGV (or other) genome browser:
 
 
     finspector.fa : the candidate fusion-gene contigs (if you copy things elsewhere, make sure to als copy the index file finspector.fa.fai)
