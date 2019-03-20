@@ -64,4 +64,13 @@ docker run -v `pwd`:/data --rm trinityctat/fusioninspector:latest FusionInspecto
        --extract_fusion_reads_file FusionInspector-pe_samples/fusion_reads 
 ```
 
+If you'd like to explore a working example of the above, you can do so within the FusionInspector codebase.
 
+Just do the following:
+
+``` bash
+    cd FusionInspector/Docker
+    ./__test_run_Docker.sh
+```
+
+and it should download a CTAT genome lib and then run the provided sample data using the Docker image.
