@@ -51,7 +51,7 @@ fusion_files_list="${TESTDIR}/fusion_targets.A.txt,${TESTDIR}/fusion_targets.B.t
 left_fq="${TESTDIR}/test.reads_1.fastq.gz"
 right_fq="${TESTDIR}/test.reads_2.fastq.gz"
 
-docker run -v `pwd`/../:/data --rm trinityctat/fusioninspector:${VERSION} FusionInspector  \
+docker run -v `pwd`:/data --rm trinityctat/fusioninspector:latest FusionInspector  \
        --fusions $fusion_files_list \
        --out_dir ${TESTDIR}/FusionInspector-by-docker \
        --left_fq ${left_fq} \
@@ -63,3 +63,5 @@ docker run -v `pwd`/../:/data --rm trinityctat/fusioninspector:${VERSION} Fusion
        --examine_coding_effect \
        --extract_fusion_reads_file FusionInspector-pe_samples/fusion_reads 
 ```
+
+
