@@ -13,7 +13,7 @@ Optionally, Trinity de novo transcriptome assembly can be executed as part of th
 
 ## Visualizations
 
-The evidence for fusions as evaluated by FusionInspector are easily viewed and navigated via html-based fusion reports included as output. Alternatively, outputs in standard formats (bed, gtf, fasta) can be visualized in a    genome browser such as IGV. Examples are provided below.
+The evidence for fusions as evaluated by FusionInspector are easily viewed and navigated via [html-based fusion reports](FusionInspector-Visualizations) included as output. Alternatively, outputs in standard formats (bed, gtf, fasta) can be visualized in a    genome browser such as IGV. Examples are provided below.
 
 <img src="images/FusionInspector_igv_report.png" />
 
