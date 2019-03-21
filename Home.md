@@ -54,7 +54,7 @@ Given this list of fusions, we'll run FusionInspector like so:
 
 ## Outputs of FusionInspector
 
-The [FusionInspector Outputs](FusionInspector-Outputs-Described) include several outputs that are fully described at the link provided.  If Trinity de novo assembly is included, the reconstructed fusion transcript sequences and fusion/genome alignments are provided and integrated into the visualizations.
+The [FusionInspector Outputs](FusionInspector-Outputs-Described) include several outputs that are fully described at the link provided.  If [Trinity de novo assembly is included](De novo reconstruction of fusion transcripts), the reconstructed fusion transcript sequences and fusion/genome alignments are provided and integrated into the visualizations.
 
 
 ## Example data and execution
