@@ -17,6 +17,9 @@ The evidence for fusions as evaluated by FusionInspector are easily viewed and n
 
 <img src="images/FusionInspector_igv_report.png" />
 
+See [FusionInspector Visualizations](FusionInspector-Visualizations) for detailed options.
+
+
 ## Installation Requirements
 
 Installing FusionInspector should be a breeze. It does require additional popular software such as the STAR aligner and samtools, but FusionInspector is written in Python and doesn't require any compilation.  If you can use Docker, we have a FusionInspector Docker image that comes with all companion software integrated. See [Installing FusionInspector](installing-FusionInspector) for all installation details.  
