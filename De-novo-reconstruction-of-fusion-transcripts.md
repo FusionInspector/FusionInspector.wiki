@@ -1,5 +1,3 @@
-# De novo Reconstruction of Fusion Transcripts
-
 Fusion transcripts can be de novo reconstructed from the RNA-seq reads when the 'FusionInspector --include_Trinity' option is invoked.  Trinity will perform genome-guided de novo assembly of the reads aligned to the mini-fusion contigs. These de novo assembled transcripts are then aligned to the mini-fusion contigs using the gmap aligner.  Those Trinity-assembled transcripts that are found to correspond to fusion transcripts are identified and reported in the following output files:
 
 * finspector.gmap_trinity_GG.fusions.fasta :  fasta file containing the de novo assembled transcript sequences.
