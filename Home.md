@@ -50,7 +50,7 @@ Given this list of fusions, we'll run FusionInspector like so:
                     --left_fq rnaseq_1.fq --right_fq rnaseq_2.fq \
                     --out_dir my_FusionInspector_outdir \
                     --out_prefix finspector \
-                    --prep_for_IGV
+                    --vis
 
 ## Outputs of FusionInspector
 
