@@ -12,6 +12,7 @@ A table of fusions and attributes are provided in the initial view:
 
 <img src="images/FusionInspector_igvreports_table.png" />
 
+&nbsp;
 
 If you select a fusion, it will create a tab that shows the evidence for the visualization in a web-based igv view.
 
