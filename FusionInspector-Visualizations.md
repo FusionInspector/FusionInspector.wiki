@@ -8,9 +8,16 @@ Either method requires that you enable the 'FusionInspector --vis' parameter at 
 
 When the `FusionInspector --vis` parameter is set, FusionInspector will generate an html summary file 'finspector.fusion_inspector_web.html' that can be opened in your web browser, allowing you to navigate the evidence for the fusions.  An [example finspector.fusion_inspector_web.html](https://raw.githubusercontent.com/wiki/FusionInspector/FusionInspector/HTML/finspector.fusion_inspector_web.html) is available - just right-click the link, save as html file, and open in your browser.  An  example view is shown below.
 
-<img src="images/FusionInspector_igv_report.png" />
+A table of fusions and attributes are provided in the initial view:
+
+<img src="images/FusionInspector_igvreports_table.png" />
+
 
 If you select a fusion, it will create a tab that shows the evidence for the visualization in a web-based igv view.
+
+<img src="images/FusionInspector_igv_report.png" />
+
+
 
 This system was developed using [igv-reports](https://github.com/igvteam/igv-reports).
 
