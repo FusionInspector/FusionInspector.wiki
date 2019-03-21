@@ -1,6 +1,8 @@
 # FusionInspector Visualization
 
+There are several ways to visualize and explore the FusionInspector results.  The methods we advocate below leverage the web-based or desktop-based **Integrative Genomics Viewer**.
 
+Either method requires that you enable the 'FusionInspector --vis' parameter at execution.  If you've already obtained results and did not include that parameter, just rerun your original command and include the --vis parameter, and it should just generate the missing content required for visualization.
 
 ## fusion_inspector_web.html (self-contained dynamic html)
 
@@ -13,7 +15,9 @@ If you select a fusion, it will create a tab that shows the evidence for the vis
 This system was developed using [igv-reports](https://github.com/igvteam/igv-reports).
 
 
-a number of files as shown below are generated for viewing in the IGV (or other) genome browser:
+## Visualization using Desktop-IGV
+
+When envoking the 'FusionInspector --vis' parameter, it will generate a number of files that can be leveraged for viewing the evidence in [IGV](https://software.broadinstitute.org/software/igv/) (or other) genome browser:
 
     finspector.fa : the candidate fusion-gene contigs (if you copy things elsewhere, make sure to als copy the index file finspector.fa.fai)
     finspector.bed : the reference gene structure annotations for fusion partners
