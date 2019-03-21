@@ -94,3 +94,7 @@ The fusion allelic ratio (FAR) is computed as a pragmatic way of estimating the 
 In the above image, there are 2 fusion-supporting fragments (green), there are 3 fragments (blue) that correspond to the non-fused geneA allele, and there is 1 fragment (purple) supporting the non-fused geneB allele.  The fusion allele ratio (FAR) is computed separately for each of the fused genes and reflects the proportion of evidence supporting the fused-allele as compared to the number of reads supporting the non-fused allele and overlapping the fusion transcript breakpoint.  While this is not a highly accurate measurement of the ratio of fused vs. non-fused transcripts, it's a useful metric to serve as a proxy for this information.  Accurate measurements would require performing abundance estimation based on knowing the exact structures and lengths of the full-length fused and non-fused isoforms being expressed.  This additional functionality is still pending but will be addressed in a future software release.  
 
 >For now, we use FFPM as our proxy for fusion transcript expression, and FAR as a proxy for relative expression of the fusion transcript to non-fused alleles.
+
+## De novo reconstruction of Fusion Transcripts
+
+Invoke the 'FusionInspector --include_Trinity' to include de novo reconstruction of fusion transcripts.  See our [De novo Reconstruction of Fusion Transcripts](De-novo-reconstruction-of-fusion-transcripts) documentation for complete details.
