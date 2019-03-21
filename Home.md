@@ -68,7 +68,7 @@ Contact us on our google group <https://groups.google.com/forum/#!forum/trinity_
 
 ## Acknowledgements
 
-FusionInspector is primarily a collaboration between [Brian Haas (Broad Institute)](https://personal.broadinstitute.org/bhaas/) and [Alex Dobin (Cold Spring Harbor Laboratory)](https://scholar.google.com/citations?user=2LAxpBsAAAAJ&hl=en), and developed as part of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki).  The igv-reports based fusion report derives from a collaboration with [James Robinson](https://github.com/jrobinso). 
+FusionInspector is primarily a collaboration between [Brian Haas (Broad Institute)](https://personal.broadinstitute.org/bhaas/) and [Alex Dobin (Cold Spring Harbor Laboratory)](https://scholar.google.com/citations?user=2LAxpBsAAAAJ&hl=en), and developed as part of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki).  The [igv-reports](https://github.com/igvteam/igv-reports) based fusion report derives from a collaboration with [James Robinson](https://github.com/jrobinso). 
 
 ## Funding
 
