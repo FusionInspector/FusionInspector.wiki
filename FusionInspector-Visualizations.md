@@ -1,7 +1,19 @@
-## Visualizing the Fusion Evidence
+# FusionInspector Visualization
 
-When the `--prep_for_IGV` parameter is specified, a number of files as shown below are generated for viewing in the IGV (or other) genome browser:
 
+
+## fusion_inspector_web.html (self-contained dynamic html)
+
+When the `FusionInspector --vis` parameter is set, FusionInspector will generate an html summary file 'finspector.fusion_inspector_web.html' that can be opened in your web browser, allowing you to navigate the evidence for the fusions.  An [example finspector.fusion_inspector_web.html](https://raw.githubusercontent.com/wiki/FusionInspector/FusionInspector/HTML/finspector.fusion_inspector_web.html) is available - just right-click the link, save as html file, and open in your browser.  An  example view is shown below.
+
+<img src="images/FusionInspector_igv_report.png" />
+
+If you select a fusion, it will create a tab that shows the evidence for the visualization in a web-based igv view.
+
+This system was developed using [igv-reports](https://github.com/igvteam/igv-reports).
+
+
+a number of files as shown below are generated for viewing in the IGV (or other) genome browser:
 
     finspector.fa : the candidate fusion-gene contigs (if you copy things elsewhere, make sure to als copy the index file finspector.fa.fai)
     finspector.bed : the reference gene structure annotations for fusion partners
