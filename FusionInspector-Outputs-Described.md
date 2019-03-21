@@ -1,6 +1,6 @@
 ## Output of FusionInspector
 
-The final output of FusionInspector is a file called 'finspector.fusion_predictions.final.abridged.FFPM', which you'll find in the --out_dir specified.  The format of this file is tab-delimited and contains the following fields and formatting:
+The final output of FusionInspector is a file called 'finspector.FusionInspector.fusions.abridged.tsv', which you'll find in the --out_dir specified.  The format of this file is tab-delimited and contains the following fields and formatting:
 
 >Scroll the window below to the right to see all the fields.
 
