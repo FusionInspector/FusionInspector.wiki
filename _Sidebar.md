@@ -3,3 +3,4 @@
 * [Running FusionInspector](Home#running-fusioninspector)
 * [FusionInspector Outputs Described](FusionInspector-Outputs-Described)
 * [FusionInspector Visualizations](FusionInspector-Visualizations)
+* [Contact Us](Home#user-support)
