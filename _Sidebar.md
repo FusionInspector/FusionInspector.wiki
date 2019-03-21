@@ -1,4 +1,5 @@
 * [FusionInspector Home](Home)
 * [Installing FusionInspector](installing-FusionInspector)
+* [Running FusionInspector](wiki#running-fusioninspector)
 * [FusionInspector Outputs Described](FusionInspector-Outputs-Described)
 * [FusionInspector Visualizations](FusionInspector-Visualizations)
