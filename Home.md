@@ -9,7 +9,7 @@ Given a list of candidate fusion genes (as derived from running any fusion trans
 <img src="images/FusionInspector-alg_overview.png" />
 
 
-Optionally, Trinity de novo transcriptome assembly can be executed as part of the FusionInspector routine in order to de novo reconstruct fusion transcripts from the mapped reads.
+Optionally, [Trinity de novo transcriptome assembly](https://github.com/trinityrnaseq/trinityrnaseq/wiki) can be executed as part of the FusionInspector routine in order to de novo reconstruct fusion transcripts from the mapped reads.
 
 ## Visualizations
 
@@ -54,7 +54,7 @@ Given this list of fusions, we'll run FusionInspector like so:
 
 ## Outputs of FusionInspector
 
-[FusionInspector Outputs](FusionInspector-Outputs-Described)
+The [FusionInspector Outputs](FusionInspector-Outputs-Described) include several outputs that are fully described at the link provided.
 
 
 ## Example data and execution
