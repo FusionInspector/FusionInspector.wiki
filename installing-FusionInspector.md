@@ -15,16 +15,19 @@ FusionInspector requires the following companion software tools to be installed:
 
 * Perl module: Set::IntervalTree
   * can be installed like so:
+```bash
         sudo perl -MCPAN -e shell
         install Set::IntervalTree
         quit
+```
 
 >Note, the [cpanm](http://www.cpan.org/modules/INSTALL.html) tool is a useful alternative for local installations of Perl modules.
 
 * Python modules: igv-reports, requests
   * can be installed like so:
+``` bash
          pip install igv-reports requests
-
+```
 
 ### [Optional, but recommended] for de novo reconstruction of fusion transcripts
 
