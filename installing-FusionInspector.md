@@ -21,6 +21,10 @@ FusionInspector requires the following companion software tools to be installed:
 
 >Note, the [cpanm](http://www.cpan.org/modules/INSTALL.html) tool is a useful alternative for local installations of Perl modules.
 
+* Python modules: igv-reports, requests
+  * can be installed like so:
+         pip install igv-reports requests
+
 
 ### [Optional, but recommended] for de novo reconstruction of fusion transcripts
 
