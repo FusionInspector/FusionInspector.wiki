@@ -102,6 +102,10 @@ and it should download a CTAT genome lib and then run the provided sample data u
 Singularity is easier and safer to use than Docker, and is our preferred method for running FusionInspector. All modern releases of FusionInspector have a Singularity image (.simg) offered for download from the [release site](https://github.com/FusionInspector/FusionInspector/releases).  If you have [Singularity](https://sylabs.io/docs/) installed and the .simg file downloaded, you can run FusionInspector like so:
 
 ```
+fusion_files_list="fusion_targets.A.txt,fusion_targets.B.txt,fusion_targets.C.txt"
+left_fq="reads_1.fastq.gz"
+right_fq="reads_2.fastq.gz"
+
 singularity exec -e -B `pwd` -B /path/to/ctat_genome_lib_build_dir \
     FusionInspector.v${VERSION}.simg FusionInspector \
     --fusions $fusion_files_list \
