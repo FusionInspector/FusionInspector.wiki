@@ -53,7 +53,8 @@ If you're looking to apply FusionInspector using a different target, you'll need
 
 
 ## Other Installation Alternatives
-
+<img src="https://s3.amazonaws.com/media-p.slid.es/uploads/602799/images/3238125/moby.svg" width=200 />
+<a name='Docker'></a>
 ### Docker
 
 FusionInspector is available on DockerHub at <https://hub.docker.com/r/trinityctat/fusioninspector>
@@ -89,3 +90,29 @@ Just do the following:
 ```
 
 and it should download a CTAT genome lib and then run the provided sample data using the Docker image.
+
+
+
+<a name='Singularity'></a>
+### Singularity
+
+<img src="https://sylabs.io/assets/images/logos/singularity.png" width=200 >
+
+Singularity is easier and safer to use than Docker, and is our preferred method for running FusionInspector. All modern releases of FusionInspector have a Singularity image (.simg) offered for download from the [release site](https://github.com/FusionInspector/FusionInspector/releases).  If you have [Singularity](https://sylabs.io/docs/) installed and the .simg file downloaded, you can run FusionInspector like so:
+
+```
+singularity exec -e -B `pwd` -B /path/to/ctat_genome_lib_build_dir \
+    FusionInspector.v${VERSION}.simg FusionInspector \
+    --fusions $fusion_files_list \
+       --output_dir FusionInspectorOutDir \
+       --left_fq ${left_fq} \
+       --right_fq ${right_fq} \
+       --genome_lib /path/to/ctat_genome_lib_build_dir  \
+       --out_prefix finspector \
+       --vis \
+       --include_Trinity \
+       --examine_coding_effect \
+       --extract_fusion_reads_file FusionInspectorOutDir/fusion_reads 
+
+```
+
