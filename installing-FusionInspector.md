@@ -54,6 +54,7 @@ If you're looking to apply FusionInspector using a different target, you'll need
 
 ## Other Installation Alternatives
 <img src="https://s3.amazonaws.com/media-p.slid.es/uploads/602799/images/3238125/moby.svg" width=200 />
+
 <a name='Docker'></a>
 ### Docker
 
