@@ -1,5 +1,6 @@
 # Installing FusionInspector
 
+If you can use [Docker](#Docker) or [Singularity](#Singularity) (preferred), that's the easiest way to hit the ground running!  All software you need comes installed in the images and it's easy to run if you have either installed. 
 
 ## Software requirements:
 
