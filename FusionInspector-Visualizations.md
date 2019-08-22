@@ -64,3 +64,8 @@ The view (from invoking `igv.sh` or the manual steps) would look similar to this
 
 where you can readily examine the paired-end and split-read evidence for any of the supported fusions. 
 
+
+For more information on how to interpret what you see in IGV, please see this training video:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/awGN-rpLYas" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
