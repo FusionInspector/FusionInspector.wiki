@@ -67,5 +67,7 @@ where you can readily examine the paired-end and split-read evidence for any of 
 
 For more information on how to interpret what you see in IGV, please see this training video:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/awGN-rpLYas" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=awGN-rpLYas" target="_blank">
+<img src="http://img.youtube.com/vi/awGN-rpLYas/0.jpg" 
+alt="Using IGV for analyzing RNA-seq" width="400" border="10" /></a>
