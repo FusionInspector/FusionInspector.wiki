@@ -28,9 +28,11 @@ ${FusionInspector_BASEDIR}/util/sc/prep_distributed_jobs.py \
 ${FusionInspector_BASEDIR}/util/sc/write_sc_FI_cmds.py \
     --batches_list_file FI_SingleCellPE.batches.list \
     --genome_lib_dir ${CTAT_GENOME_LIB} \
-    --fusions fusion_targets.A.txt \
+    --fusions fusion_targets.txt \
      > SingleCellPE.batches.FI.cmds
 ```
+
+>The 'fusion_targets.txt' file contains the list of fusions to target, as in a standard FusionInspector run.
 
 
 - Execute the commands using multithreading:
