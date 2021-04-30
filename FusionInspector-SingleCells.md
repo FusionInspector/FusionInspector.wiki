@@ -13,7 +13,7 @@ cellnameB    /path/to/cellB_1.fastq.gz     /path/to/cellB_2.fastq.gz
 cellnameZ    /path/to/cellZ_1.fastq.gz     /path/to/cellZ_2.fastq.gz
 ```
 
-- Define batches of cells for STAR-Fusion according to N cells per execution (typically, we use N=24):
+- Define batches of cells for FusionInspector according to N cells per execution (typically, we use N=24):
 
 ```
 ${FusionInspector_BASEDIR}/util/sc/prep_distributed_jobs.py \
