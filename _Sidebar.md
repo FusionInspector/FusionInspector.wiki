@@ -2,6 +2,7 @@
 * [Installing FusionInspector](installing-FusionInspector)
 * [Running FusionInspector](Home#running-fusioninspector)
 * [FusionInspector Outputs Described](FusionInspector-Outputs-Described)
+* [Running FusionInspector on single cell transcriptomes](FusionInspector-SingleCells)
 * [De novo reconstruction of fusion transcripts](De-novo-reconstruction-of-fusion-transcripts)
 * [FusionInspector Visualizations](FusionInspector-Visualizations)
 * [Contact Us](Home#user-support)
