@@ -1,6 +1,6 @@
 # FusionInspector: In silico Validation of Fusion Transcript Predictions
 
-<img src="images/FusionInspectorsvg.png" width="175" style="background-color:white;" />
+<img src="images/FusionInspectorsvg.png" width="175"  />
 
 FusionInspector is a component of the [Trinity Cancer Transcriptome Analysis Toolkit (CTAT)](https://github.com/NCIP/Trinity_CTAT/wiki). FusionInspector assists in fusion transcript discovery by performing a supervised analysis of fusion predictions, attempting to recover and re-score evidence for such predictions. As of July, 2017, FusionInspector has been included as a component of the [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki)  suite.
 
