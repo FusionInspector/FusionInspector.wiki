@@ -47,3 +47,14 @@ Another example we observe is for predicted fusion VIM--GFAP:
 
 Here are there are many fusion isoforms, some lowly expressed and others very highly expressed. From the FAR stingray plot, we observe that those fusion isoforms that are highly expressed correspond to very low fusion allelic ratios (and so the unfused counterparts must be very highly expressed). From the expression-breakpoint-microhomology plot, we find that the most highly expressed fusions correspond to nonconsensus splice breakpoints and have multiple microhomologies in close proximity to the breakpoint. This strongly suggests that those highly expressed fusion isoforms are more likely to be RT-artifacts and not biologically relevant.  There are other fusion isoforms (represented as small purple dots) that could very well be real - but if the unfused genes are expressed at high levels, they could reflect some background rate of cis- or trans-spliced product and considered suspicious.
 
+# Predicting COSMIC-like fusions
+
+COSMIC fusions - used as a proxy for biologically-relevant/functional fusions - tend to have certain characteristics in common, such as moderate to high expression, 3'-FAR that exceeds 5'-FAR, lack of microhomologies proximal to the fusion breakpoint, and agreement of the fusion breakpoint with reference exon splice sites. Other groups of fusion transcript predictions are often found with microhomology enrichments and expression characteristics that suggest bioinformatic or RT-artifacts.  Using machine learning, we built and trained a predictor to assign fusions to the following categories:
+
+- cosmic-peak-enriched
+- cosmic-like
+- high_counter_evidence
+- expr_microH_RT_artifact?
+- high_FAR_microH_bioinf_artifact?
+
+
