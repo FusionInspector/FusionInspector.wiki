@@ -41,4 +41,9 @@ An example for COSMIC fusion TMPRSS2--ERG is shown below:
 
 Attributes of TMPRSS2--ERG that we can glean from the above plot include: from the fusion FAR stringray plot, we observe low to moderate fusion expression levels with the fusion typically more highly expressed than the unfused alleles. From the expression-breakpoint-microhomology plot, we observe multiple fusion isoforms that exist with some isoforms more highly expressed than others. All of the isoforms coincide with reference gene structure exon boundaries and none look to be at or neighboring sites of microhomology. Of course, TMPRSS2--ERG is one of the best known cancer fusions and what we see here is a flagship example for qualities of a hallmark biologically relevant fusion.
 
+Another example we observe is for predicted fusion VIM--GFAP:
+
+<img src="images/VIM--GFAP.micro_expr_brkpt_plot.png" alt="VIM--GFAP.micro_expr_brkpt_plot.png" />
+
+Here are there are many fusion isoforms, some lowly expressed and others very highly expressed. From the FAR stingray plot, we observe that those fusion isoforms that are highly expressed correspond to very low fusion allelic ratios (and so the unfused counterparts must be very highly expressed). From the expression-breakpoint-microhomology plot, we find that the most highly expressed fusions correspond to nonconsensus splice breakpoints and have multiple microhomologies in close proximity to the breakpoint. This strongly suggests that those highly expressed fusion isoforms are more likely to be RT-artifacts and not biologically relevant.  There are other fusion isoforms (represented as small purple dots) that could very well be real - but if the unfused genes are expressed at high levels, they could reflect some background rate of cis- or trans-spliced product and considered suspicious.
 
