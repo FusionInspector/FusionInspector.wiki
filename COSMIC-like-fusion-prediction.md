@@ -24,7 +24,7 @@ With the '--incl_microH_expr_brkpt_plots' parameter enabled, FusionInspector gen
 
 The 'fusion-stingray' plot presents the fusion allelic ratio (FAR) data like so:
 
-<img src="Stingray_FAR_fusion_plot.png" alt="fusion FAR stingray plot" />
+<img src="images/Stingray_FAR_fusion_plot.png" alt="fusion FAR stingray plot" />
 
 
 
