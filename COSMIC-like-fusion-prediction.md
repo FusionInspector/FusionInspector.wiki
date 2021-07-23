@@ -32,6 +32,8 @@ Another plot useful for exploring sequence and expression characteristics of fus
 
 <img src="images/fusion-expression-breakpoint-microhomology-plot.png" alt="fusion-expression-breakpoint-microhomology plot" />
 
+The above expression-breakpoint-microhomology plot includes several useful features for interrogating predicted fusion transcripts.  The fusion gene partners are each drawn with their (isoform-collapsed) exon structures along the X and Y axes. Fusion breakpoints are plotted according to positions in each gene, with size, shape, and color corresponding to expression level, consensus/nonconsensus splice signals at the breakpoint, and whether the breakpoint coincides with a reference gene exon boundary, respectively. 
+
 
 An example for COSMIC fusion TMPRSS2--ERG is shown below:
 
