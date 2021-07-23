@@ -9,10 +9,26 @@ In another example, we find a lowly expressed fusion transcript prediction where
 In a third example, we find a moderately to highly expressed fusion derived from two fusion partner genes that are each themselves (as unfused) expressed at moderate to high levels. The fusion transcript breakpoints are found to coincide with sites of microhomology between the two fusion partner genes and the breakpoint does not coincide with reference gene structure exon boundaries. Furthermore, the fusion breakpoints do not match canonical splice signals as would be expected from a spliced fusion product. In this case, the data suggest that the fusion transcript derives from a likely RT-artifact and not a biologically relevant result.
 
 
-The features that FusionInspector examines include:
+To facilitate this kind of reasoning about predictred fusion transcripts and prioritizing candidates for further study, FusionInspector captures and reports characteristics of relevance including:
 
 - fusion expression levels (FFPM)
 - [fusion allelic ratios](https://github.com/FusionInspector/FusionInspector/wiki/FusionInspector-Outputs-Described#fusion-allelic-ratio) (FAR)
 - expression levels for each the unfused gene partners (counter FFPM)
 - fusion transcript breakpoint characteristics: fusion transcript breakpoints at reference annotation splice sites (annot splice) and whether or not the splice site has canonical dinucleotide splice site boundaries.
 - number of microhomologies observed between the fusion partner genes and distance of the nearest site of microhomology to the fusion breakpoint.
+
+
+FusionInspector generates plots to help guide interpretation of these features.
+
+With the '--incl_microH_expr_brkpt_plots' parameter enabled, FusionInspector generates 'fusion-stingray' and 'fusion-expression-breakpoint-microhomology' plots in pdf format. 
+
+The 'fusion-stingray' plot presents the fusion allelic ratio (FAR) data like so:
+
+
+
+
+
+
+An example for COSMIC fusion TMPRSS2--ERG is shown below:
+
+
