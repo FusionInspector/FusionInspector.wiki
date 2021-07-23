@@ -26,7 +26,11 @@ The 'fusion-stingray' plot presents the fusion allelic ratio (FAR) data like so:
 
 <img src="images/Stingray_FAR_fusion_plot.png" alt="fusion FAR stingray plot" />
 
+The above plots both the left (5') FAR in the upper half and the right (3') FAR in the bottom half of the plot. Shown here are FAR values observed for COSMIC fusions, GTEx normal fusions, and those fusions we found in TCGA and not GTEx (presumed enriched for tumor-relevant fusions).  The position of the data point indicates the FAR based on each fusion gene partner (y-axis) and the expression of the fusion transcript itself (x-axis). Specific fusion examples below will detail how this is useful.
 
+Another plot useful for exploring sequence and expression characteristics of fusions is the expression-breakpoint-microhomology plot, detailed below:
+
+<img src="images/fusion-expression-breakpoint-microhomology-plot.png" alt="fusion-expression-breakpoint-microhomology plot" />
 
 
 An example for COSMIC fusion TMPRSS2--ERG is shown below:
