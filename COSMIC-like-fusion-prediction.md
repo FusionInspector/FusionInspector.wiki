@@ -37,4 +37,8 @@ The above expression-breakpoint-microhomology plot includes several useful featu
 
 An example for COSMIC fusion TMPRSS2--ERG is shown below:
 
-(still under construction)
+<img src="images/TMPRSS2--ERG.expression_micro_stingray_plot.png" alt="TMPRSS2--ERG.expression_micro_stingray_plot.png" />
+
+Attributes of TMPRSS2--ERG that we can glean from the above plot include: from the fusion FAR stringray plot, we observe low to moderate fusion expression levels with the fusion typically more highly expressed than the unfused alleles. From the expression-breakpoint-microhomology plot, we observe multiple fusion isoforms that exist with some isoforms more highly expressed than others. All of the isoforms coincide with reference gene structure exon boundaries and none look to be at or neighboring sites of microhomology. Of course, TMPRSS2--ERG is one of the best known cancer fusions and what we see here is a flagship example for qualities of a hallmark biologically relevant fusion.
+
+
