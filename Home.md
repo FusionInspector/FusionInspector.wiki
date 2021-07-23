@@ -22,7 +22,11 @@ See [FusionInspector Visualizations](FusionInspector-Visualizations) for detaile
 
 ## Evaluation of Fusions as COSMIC-like or likely artifacts
 
-content under construction
+FusionInspector computes metrics associated with the expression of the fusion transcript, the expression of the unfused partner genes, and examines sequence characteristics of the splice sites and positions of microhomologies observed between the partner genes. These data and related visualizations allow for reasoning about the quality of the evidence supporting the fusion transcript and whether or not the fusions likely reflect biologically relevant transcripts or instead more likely to be derived from experimental or bioinformatic artifacts.
+
+Known cancer-relevant fusion transcripts (ie. those annotated in the COSMIC fusion database) tend to be enriched for certain properties such as being highly expressed, having breakpoints that coincide with reference gene annotation splice junctions, having few microhomologies detected between the fusion partners or near the putative fusion transcript breakpoints, and having relatively high fusion allelic ratio for the 3' fusion partner as compared to the 5' partner.  Based on these features, FusionInspector can make predictions whether target fusion predictions appear to be COSMIC-like or if they have features that suggest being artifact-derived.
+
+
 
 
 ## Installation Requirements
