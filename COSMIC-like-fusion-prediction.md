@@ -1,3 +1,18 @@
 # COSMIC-like or Artifact-like Fusion Analysis
 
-FusionInspector
+There are certain features of predicted fusion transcripts that when evaluated together can help reason about the quality of evidence supporting the fusion transcript and whether or not the fusion is likely to be biologically relevant as opposed to being derived from an experimental or bioinformatic artifact. 
+
+For example, a moderately to highly expressed fusion transcript is found between two different genes. The genes have little detectable sequence similarity between them and so are unlikely to produce experimental RT-artifacts or have fusion evidence reads derive from mis-mapped reads. Also, the fusion breakpoint exists between exons that are normally involved in splicing in the unfused genes. In this case, we have little reason to suspect that the putative fusion is anything other than a bonafide fusion transcript.
+
+In another example, we find a lowly expressed fusion transcript prediction where both unfused partners are each expressed at very high levels.  The computed fusion allelic ratio is found to be very low. The fusion transcript breakpoint occurs at reference gene splice sites. We don't detect any pattern of microhomologies between the two genes that would lead us to suspect that read mis-mappings or RT-artifacts could be contributing to our findings. Perhaps there is a low level of cis- or trans-splicing derived from the highly expressed fusion partners. We might not prioritize this fusion as likely to be biologically relevant based on these data alone.
+
+In a third example, we find a moderately to highly expressed fusion derived from two fusion partner genes that are each themselves (as unfused) expressed at moderate to high levels. The fusion transcript breakpoints are found to coincide with sites of microhomology between the two fusion partner genes and the breakpoint does not coincide with reference gene structure exon boundaries. Furthermore, the fusion breakpoints do not match canonical splice signals as would be expected from a spliced fusion product. In this case, the data suggest that the fusion transcript derives from a likely RT-artifact and not a biologically relevant result.
+
+
+The features that FusionInspector examines include:
+
+- fusion expression levels (FFPM)
+- [fusion allelic ratios](https://github.com/FusionInspector/FusionInspector/wiki/FusionInspector-Outputs-Described#fusion-allelic-ratio) (FAR)
+- expression levels for each the unfused gene partners (counter FFPM)
+- fusion transcript breakpoint characteristics: fusion transcript breakpoints at reference annotation splice sites (annot splice) and whether or not the splice site has canonical dinucleotide splice site boundaries.
+- number of microhomologies observed between the fusion partner genes and distance of the nearest site of microhomology to the fusion breakpoint.
