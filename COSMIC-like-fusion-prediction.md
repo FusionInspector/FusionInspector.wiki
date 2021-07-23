@@ -51,10 +51,14 @@ Here are there are many fusion isoforms, some lowly expressed and others very hi
 
 COSMIC fusions - used as a proxy for biologically-relevant/functional fusions - tend to have certain characteristics in common, such as moderate to high expression, 3'-FAR that exceeds 5'-FAR, lack of microhomologies proximal to the fusion breakpoint, and agreement of the fusion breakpoint with reference exon splice sites. Other groups of fusion transcript predictions are often found with microhomology enrichments and expression characteristics that suggest bioinformatic or RT-artifacts.  Using machine learning, we built and trained a predictor to assign fusions to the following categories:
 
-- cosmic-peak-enriched
-- cosmic-like
-- high_counter_evidence
-- expr_microH_RT_artifact?
-- high_FAR_microH_bioinf_artifact?
+- cosmic-peak-enriched : has features found enriched among many COSMIC fusions such as TMPRSS2--ERG, FGFR3--TACC3, BCR--ABL1 and many others.
+- cosmic-like : has features similar to at least two other known COSMIC fusions.
+- high_counter_evidence : the unfused fusion partner genes are very highly expressed, far more than the fusion transcript, and hence the fusion transcript might reflect some background level of cis- or trans- splicing.
+- expr_microH_RT_artifact? : plenty of microhomologies exist and are proximal to the breakpoint, and the unfused fusion gene partners are highly expressed - features suggestive of being an RT artifact.
+- high_FAR_microH_bioinf_artifact? - the exceptionally high fusion allelic ratio coupled with microhomologies near the breakpoint are highly suggestive of a read mis-mapping / bioinformatic artifact.
+
+
+To obtain the above predictions for fusions when running FusionInspector, invoke the '--predict_cosmic_like' parameter.
+
 
 
