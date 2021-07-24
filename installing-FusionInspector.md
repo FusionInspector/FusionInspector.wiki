@@ -63,7 +63,9 @@ We provide several alternative resources for human fusion transcript detection d
 If you're looking to apply FusionInspector using a different target, you'll need to generate the required resources as described by our [FusionFilter](http://FusionFilter.github.io) resource builder.  
 
 
-## Other Installation Alternatives
+>Our [Dockerfile](https://github.com/FusionInspector/FusionInspector/blob/master/Docker/Dockerfile) provides the best documentation for how the full software stack gets installed on linux.
+
+## Other Installation Alternatives (Recommended)
 <img src="https://s3.amazonaws.com/media-p.slid.es/uploads/602799/images/3238125/moby.svg" width=200 />
 
 <a name='Docker'></a>
