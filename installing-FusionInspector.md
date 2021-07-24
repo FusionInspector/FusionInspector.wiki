@@ -30,7 +30,6 @@ cpanm install Carp::Assert
 cpanm install JSON::XS.pm
 ```
 
->Note, the [cpanm](http://www.cpan.org/modules/INSTALL.html) tool is a useful alternative for local installations of Perl modules.
 
 * Python modules: igv-reports, requests
   * can be installed like so:
