@@ -66,15 +66,15 @@ To obtain the above predictions for fusions when running FusionInspector, invoke
 For the above operations to work in FusionInspector, you must have the [R software](https://www.r-project.org/) installed along with the following R packages:
 
 ```bash
-
+# launch R
 R
 
-install.packages("BiocManager", repos="http://cran.us.r-project.org")
-BiocManager::install("argparse")
-BiocManager::install("tidyverse")
-BiocManager::install("cowplot")
-BiocManager::install("ranger")
-
+# install packages
+>install.packages("BiocManager", repos="http://cran.us.r-project.org")
+>BiocManager::install("argparse")
+>BiocManager::install("tidyverse")
+>BiocManager::install("cowplot")
+>BiocManager::install("ranger")
 
 ```
 
