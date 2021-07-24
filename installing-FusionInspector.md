@@ -4,30 +4,40 @@ If you can use [Docker](#Docker) or [Singularity](#Singularity) (preferred), tha
 
 ## Software requirements:
 
+Again - see above. Just use our [Singularity](#Singularity) or [Docker](#Docker) images - super simple and super convenient. :-)  But if you choose to do a native installation, please continue reading.
+
 FusionInspector requires the following companion software tools to be installed:
 
 * [FusionInspector](https://github.com/FusionInspector/FusionInspector/releases) software itself, of course.
+  * run 'make' in the base installation directory to compile included software.
+
 
 * [STAR](https://github.com/alexdobin/STAR)
-  * currently using version 2.6.1a
-  * you can use a newer version of STAR, but it may not be compatible with the plug-n-play data resource lib described below.
+  * use the version of STAR that is compatible with the required ctat genome lib as indicated in the [FusionInspector releases page](https://github.com/FusionInspector/FusionInspector/releases). The STAR compatibility matrix is available [here](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix).
 
 * [samtools](https://sourceforge.net/projects/samtools/files/samtools/) (modern versions, 1.3+)
 
-* Perl module: Set::IntervalTree
+* Perl modules:
   * can be installed like so:
 ```bash
-        sudo perl -MCPAN -e shell
-        install Set::IntervalTree
-        quit
+curl -L https://cpanmin.us | perl - App::cpanminus
+
+cpanm install PerlIO::gzip
+cpanm install Set::IntervalTree
+cpanm install DB_File
+cpanm install URI::Escape
+cpanm install Carp::Assert
+cpanm install JSON::XS.pm
 ```
 
 >Note, the [cpanm](http://www.cpan.org/modules/INSTALL.html) tool is a useful alternative for local installations of Perl modules.
 
 * Python modules: igv-reports, requests
   * can be installed like so:
-``` bash
-         pip install igv-reports requests
+```bash 
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py && python get-pip.py
+
+pip install numpy requests igv-reports
 ```
 
 ### [Optional, but recommended] for de novo reconstruction of fusion transcripts
