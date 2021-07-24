@@ -39,7 +39,7 @@ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py && python get-pip.py
 pip install numpy requests igv-reports
 ```
 
-### [Optional, but recommended] for de novo reconstruction of fusion transcripts
+### [Optional] for de novo reconstruction of fusion transcripts
 
 The following are needed if you want to perform de novo reconstruction of fusion transcripts
 
