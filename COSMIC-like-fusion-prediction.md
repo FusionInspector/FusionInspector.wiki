@@ -61,4 +61,20 @@ COSMIC fusions - used as a proxy for biologically-relevant/functional fusions - 
 To obtain the above predictions for fusions when running FusionInspector, invoke the '--predict_cosmic_like' parameter.
 
 
+# Additional software installation requirements
+
+For the above operations to work in FusionInspector, you must have the [R software](https://www.r-project.org/) installed along with the following R packages:
+
+```bash
+
+R
+
+install.packages("BiocManager", repos="http://cran.us.r-project.org")
+BiocManager::install("argparse")
+BiocManager::install("tidyverse")
+BiocManager::install("cowplot")
+BiocManager::install("ranger")
+
+
+```
 
