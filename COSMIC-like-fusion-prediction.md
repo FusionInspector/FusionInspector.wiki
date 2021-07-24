@@ -54,7 +54,7 @@ COSMIC fusions - used as a proxy for biologically-relevant/functional fusions - 
 - cosmic-peak-enriched : has features found enriched among many COSMIC fusions such as TMPRSS2--ERG, FGFR3--TACC3, BCR--ABL1 and many others.
 - cosmic-like : has features similar to at least two other known COSMIC fusions.
 - high_counter_evidence : the unfused fusion partner genes are very highly expressed, far more than the fusion transcript, and hence the fusion transcript might reflect some background level of cis- or trans- splicing.
-- expr_microH_RT_artifact? : plenty of microhomologies exist and are proximal to the breakpoint, and the unfused fusion gene partners are highly expressed - features suggestive of being an RT artifact.
+- expr_microH_RT_artifact? : plenty of microhomologies exist and are proximal to the breakpoint, and the unfused fusion gene partners are highly expressed - features suggestive of being an RT artifact. Note, the '?' intentionally reflects our suspicion of the fusion call.
 - high_FAR_microH_bioinf_artifact? - the exceptionally high fusion allelic ratio coupled with microhomologies near the breakpoint are highly suggestive of a read mis-mapping / bioinformatic artifact.
 
 
