@@ -79,6 +79,10 @@ Contact us on our google group <https://groups.google.com/forum/#!forum/trinity_
 
 FusionInspector is primarily a collaboration between [Brian Haas (Broad Institute)](https://personal.broadinstitute.org/bhaas/) and [Alex Dobin (Cold Spring Harbor Laboratory)](https://scholar.google.com/citations?user=2LAxpBsAAAAJ&hl=en), and developed as part of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki).  The [igv-reports](https://github.com/igvteam/igv-reports) based fusion report derives from a collaboration with [James Robinson](https://github.com/jrobinso). 
 
+## Literature Reference
+
+Our preprint for the FusionInspector manuscript is available on bioRxiv as [Targeted in silico characterization of fusion transcripts in tumor and normal tissues via FusionInspector](https://www.biorxiv.org/content/10.1101/2021.08.02.454639v1)
+
 ## Funding
 
 CTAT-Mutations is supported as part of the [Trinity CTAT Project](https://github.com/NCIP/Trinity_CTAT/wiki), funded by the [National Cancer Institute Informatics Technology for Cancer Research](https://itcr.cancer.gov/)
