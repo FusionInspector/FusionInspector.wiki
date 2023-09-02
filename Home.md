@@ -80,7 +80,8 @@ FusionInspector is primarily a collaboration between [Brian Haas (Broad Institut
 
 ## Literature Reference
 
-[Targeted in silico characterization of fusion transcripts in tumor and normal tissues via FusionInspector](https://www.sciencedirect.com/science/article/pii/S2667237523000863?via%3Dihub)
+[Targeted in silico characterization of fusion transcripts in tumor and normal tissues via FusionInspector. Cell Rep Methods
+. 2023 May 8;3(5):100467. doi: 10.1016/j.crmeth.2023.100467.](https://www.sciencedirect.com/science/article/pii/S2667237523000863?via%3Dihub)
 
 ## Funding
 
