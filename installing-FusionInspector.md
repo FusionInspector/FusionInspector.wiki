@@ -82,7 +82,7 @@ right_fq="${TESTDIR}/test.reads_2.fastq.gz"
 
 docker run -v `pwd`:/data --rm trinityctat/fusioninspector:latest FusionInspector  \
        --fusions $fusion_files_list \
-       --out_dir ${TESTDIR}/FusionInspector-by-docker \
+       --output_dir ${TESTDIR}/FusionInspector-by-docker \
        --left_fq ${left_fq} \
        --right_fq ${right_fq} \
        --genome_lib /data/${CTAT_GENOME_LIB}/ctat_genome_lib_build_dir  \
