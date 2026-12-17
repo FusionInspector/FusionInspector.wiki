@@ -57,7 +57,7 @@ The following are needed if you want to perform de novo reconstruction of fusion
 
 FusionInspector is a component of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki), and as with the other fusion-transcriptome components of CTAT, FusionInspector leverages the CTAT genome lib data resource, containing a reference genome and corresponding protein-coding gene annotation set, and various metadata.  
 
-We provide several alternative resources for human fusion transcript detection depending on whether you want to use GRCh37 or GRCh38 reference human genomes and corresponding [Gencode](https://www.gencodegenes.org/) annotation sets.  Options are available here: <https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/>, so choose one, and below we refer to it as 'CTAT_resource_lib.tar.gz'.  The 'plug-n-play' libs are that... just download, unpack it (tar -zxvf filename.tar.gz)   
+We provide resources for human fusion transcript detection based on the GRCh38 reference human genome and corresponding [Gencode](https://www.gencodegenes.org/) annotation sets (GRCh37/hg19 and T2T-CHM13 libs are no longer provided, as of Dec 2026).  Options are available here: <https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/>, so choose one, and below we refer to it as 'CTAT_resource_lib.tar.gz'.  The 'plug-n-play' libs are that... just download, unpack it (tar -zxvf filename.tar.gz)   
 
 If you're looking to apply FusionInspector using a different target, you'll need to generate the required resources as described by our [FusionFilter](http://FusionFilter.github.io) resource builder.  
 
